@@ -1,5 +1,5 @@
 'use strict';
-const $=id=>document.getElementById(id), ANSWER_KEY=[1,3,2,2,0,3,1,3,0,0,2,1];
+const $=id=>document.getElementById(id), ANSWER_KEY=[1,3,2,0,0,2,1,3,2,1,3,0];
 let peer=null,room='',status='lobby',allowed=0,epoch=1,startedAt=0;const players=new Map(),links=new Map(),battleRows=new Map();
 const sorted=()=>[...players.values()].sort((a,b)=>b.score-a.score||b.completed-a.completed||a.joinedAt-b.joinedAt);
 function participantLink(){const u=new URL('index.html',location.href);u.searchParams.set('room',room);return u.href}
